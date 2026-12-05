@@ -77,5 +77,5 @@
     if (C.clone && first) setInterval(function(){ if (!document.getElementById('gip-top5')) { tries = 0; ready(); } }, 1000);
     go(0); fromHash();
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready); else ready();
+  if (document.readyState === 'loading' && !document.querySelector(C.after || C.before)) document.addEventListener('DOMContentLoaded', ready); else ready();
 })();
