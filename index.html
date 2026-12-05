@@ -57,8 +57,62 @@ html{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 :where(hr){border:0;border-top:1px solid color-mix(in oklab,currentColor 18%,transparent)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
-</head>
-<body>
+<!--upg-lite-head--><link rel="canonical" href="https://chochanwoo7114-dot.github.io/gip-reserve/"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:url" content="https://chochanwoo7114-dot.github.io/gip-reserve/"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "국회일보사", "url": "https://chochanwoo7114-dot.github.io/gip-reserve/", "telephone": "+82-2-783-3114", "address": {"@type": "PostalAddress", "streetAddress": "강남대로92길 31 6층 107", "addressLocality": "서울특별시 강남구", "addressCountry": "KR"}}</script><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/montserrat@5.0.8/800.css"><style id="upg-lite-css">:root{--upg-accent:#0B1F3A;--upg-focus:#1D4ED8}
+/* upg-v1 공통: 서체·편집·접근성·인쇄 */
+body{font-family:"Pretendard Variable","Pretendard","Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3{letter-spacing:-.015em;line-height:1.3;text-wrap:balance}
+h1{font-size:clamp(1.6rem,1.1rem + 2.2vw,2.5rem)}
+h2{font-size:clamp(1.3rem,1.05rem + 1.1vw,1.8rem)}
+p,li{text-wrap:pretty}
+.num,table td,input[type=number]{font-variant-numeric:tabular-nums}
+.en,.brand-en{font-family:Montserrat,"Pretendard Variable",Arial,sans-serif}
+:focus-visible{outline:3px solid var(--upg-focus,#2563eb);outline-offset:2px;border-radius:4px}
+.upg-skip{position:absolute;left:-9999px;top:8px;z-index:9999;background:#111;color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none}
+.upg-skip:focus{left:8px}
+#upg-progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--upg-accent);z-index:9998;transition:width .1s linear}
+#upg-top{position:fixed;right:16px;bottom:84px;z-index:900;width:44px;height:44px;border-radius:50%;border:1px solid var(--line,#ddd);background:#fff;color:#111;font-size:20px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.12);display:none}
+#upg-top.on{display:block}
+:target,section[id],[id^=upg-i]{scroll-margin-top:120px}
+.upg-sec{padding:44px 0;border-top:1px solid var(--line,#e5e7eb)}
+.upg-sec h2{margin:0 0 6px}
+.upg-lead{color:var(--muted,#5a6570);margin:0 0 18px}
+.upg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.upg-card{background:var(--card,#fff);border:1px solid var(--line,#e5e7eb);border-radius:14px;padding:18px}
+.upg-card h3{margin:0 0 6px;font-size:1.05rem}
+.upg-card p{margin:0;color:var(--muted,#5a6570);font-size:.95rem}
+.upg-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--upg-accent);background:var(--upg-accent);color:#fff;font-weight:700;font-size:.95rem;cursor:pointer;text-decoration:none}
+.upg-btn.ghost{background:transparent;color:var(--upg-accent)}
+.upg-in{min-height:44px;padding:0 12px;border:1px solid var(--line,#cfd6dd);border-radius:10px;font:inherit;background:#fff;color:inherit;width:100%}
+.upg-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.upg-chip{min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line,#cfd6dd);background:#fff;cursor:pointer;font:inherit;font-size:.9rem}
+.upg-chip[aria-pressed=true]{background:var(--upg-accent);border-color:var(--upg-accent);color:#fff}
+.upg-faq details{border:1px solid var(--line,#e5e7eb);border-radius:12px;padding:12px 16px;background:var(--card,#fff);margin-bottom:10px}
+.upg-faq summary{font-weight:700;cursor:pointer;list-style:none}
+.upg-faq summary::-webkit-details-marker{display:none}
+.upg-faq summary::before{content:"Q. ";color:var(--upg-accent)}
+.upg-faq details p{margin:10px 0 0;color:var(--muted,#5a6570)}
+.upg-note{font-size:.88rem;color:var(--muted,#5a6570)}
+.upg-share{display:flex;gap:8px;flex-wrap:wrap}
+#upg-bar{position:fixed;left:0;right:0;bottom:0;z-index:890;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line,#e5e7eb);backdrop-filter:blur(6px)}
+#upg-bar a{flex:1;justify-content:center}
+@media (max-width:720px){#upg-bar{display:flex}body{padding-bottom:72px}}
+.upg-hl{animation:upghl 2.2s ease}
+@keyframes upghl{0%{background:#fff3a3}100%{background:transparent}}
+@media (max-width:720px){main table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+.upg-toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:#111;color:#fff;padding:10px 16px;border-radius:10px;z-index:9999;font-size:.92rem}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{#upg-top,#upg-bar,#upg-progress,.upg-share,#gbr,.gbw-row,[id^=gip-banners]{display:none!important}body{padding:0}a{color:#000}}
+
+img{max-width:100%;height:auto}
+a,button,[role=button],input,select,textarea{touch-action:manipulation}
+::selection{background:color-mix(in srgb,var(--upg-accent) 22%,transparent)}
+html{scroll-behavior:smooth}
+.upg-lite-share{max-width:1100px;margin:0 auto;padding:22px 20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;border-top:1px solid var(--line,#e5e7eb)}
+.upg-lite-share p{margin:0;color:var(--muted,#5a6570);font-size:.92rem}
+#upg-bar .upg-btn{font-size:.95rem}
+#upg-top{left:16px;right:auto}
+</style><!--/upg-lite-head--></head>
+<body><!--upg-lite-top--><a class="upg-skip" href="#main">본문으로 바로가기</a><div id="upg-progress" aria-hidden="true"></div><!--/upg-lite-top-->
 <a class="skip" href="#main">본문 바로가기</a>
 <header><div class="wrap">
 <div class="rs-brand"><button type="button" class="ci-btn" id="ciBtn" aria-haspopup="dialog" aria-controls="ciDlg" aria-label="GIP 통합 사전 예약 센터 브랜드 아이덴티티(CI) 보기"><img src="reserve-ci-192.png" width="44" height="44" alt="GIP 통합 사전 예약 센터 심볼 마크"></button><div><b>GIP BOOK STORE <em class="gip-kname" style="display:table;margin:3px 0 1px;padding:1px 9px;border-radius:999px;font-style:normal;font-size:.72em;font-weight:800;line-height:1.5;vertical-align:middle;background:#13305C;color:#fff;letter-spacing:0">첫손님창구</em></b><span>통합 사전 예약 센터</span></div></div>
@@ -173,7 +227,7 @@ main>section.gaxt,section.gaxt{max-width:1600px;margin:14px auto 10px;padding:0 
 @media (max-width:1000px){.gax-20 ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.gax ol,.gax-20 ol{grid-template-columns:1fr}}
 </style><div class="gax-box"><h2 id="gax-h">AI를 쓰는 고객이 돈을 버는 구조가 확인돼야 AI 기업이 성공한다</h2><div class="gax-10"><h3>GIP AX GIP BOOK STORE 첫손님창구가 대표 유니콘 성공 사례를 만들어야 하는 10가지 이유</h3><ol><li><b>책이 독자의 실력이 된다</b><span>AI·투자 지식을 담은 책이 독자의 일과 돈 관리에 쓰입니다.</span></li><li><b>1997년 창간 매체의 책</b><span>30년 가까이 금융 매체를 운영한 회사의 기록이 담깁니다.</span></li><li><b>40년 경력 기자의 저서</b><span>현장을 오래 본 기자의 시각이 독자의 판단을 돕습니다.</span></li><li><b>예약 할인 10%</b><span>먼저 예약한 독자가 더 싸게 받는 구조입니다.</span></li><li><b>지금 결제하지 않는다</b><span>가격과 출간일이 확정된 뒤 결정하니 손해 볼 일이 없습니다.</span></li><li><b>이름과 이메일이면 충분</b><span>필요한 정보만 받아 부담 없이 예약합니다.</span></li><li><b>언제든 취소·삭제</b><span>개인정보 보유 기간을 밝히고 언제든 지울 수 있습니다.</span></li><li><b>전자책·소장판 선택</b><span>읽는 방식에 맞게 고를 수 있습니다.</span></li><li><b>지식 구독까지 이어진다</b><span>책에서 끝나지 않고 지식 구독으로 계속 배웁니다.</span></li><li><b>AI 시대 지식 출판의 모델</b><span>AI로 만들고 사람이 검증한 책이 팔리면 출판 방식이 바뀝니다.</span></li></ol></div><div class="gax-20"><h3>소비자가 GIP AX GIP BOOK STORE 첫손님창구에 열광하는 20가지 근거<small>이 홈페이지에 공개된 서비스와 운영 원칙에서 뽑았습니다</small></h3><ol><li><b>한 곳에서 모두 예약</b><span>책·지식 구독·AI 비서·중소기업 서비스를 한 화면에서 예약합니다.</span></li><li><b>예약 할인 10%</b><span>책은 예약하면 10% 할인이 적용됩니다.</span></li><li><b>추가 주문 5% 더</b><span>추가 주문에는 5% 할인이 더해집니다.</span></li><li><b>이름과 이메일이면 충분</b><span>복잡한 가입 없이 이름과 이메일만 남기면 됩니다.</span></li><li><b>지금 결제하지 않는다</b><span>결제는 개통 때 안내받고, 지금은 예약만 합니다.</span></li><li><b>메일 한 번으로 끝</b><span>버튼을 누르면 예약 내용이 담긴 메일이 열려 보내기만 누르면 됩니다.</span></li><li><b>전화로도 예약</b><span>메일이 어려우면 02-783-3114로 전화해 예약할 수 있습니다.</span></li><li><b>가격·출간일 확정 안내</b><span>결제 개통 때 확정된 가격과 출간일을 알려 드립니다.</span></li><li><b>개인정보 보유 기간 명시</b><span>안내 뒤 1년이 지나면 파기한다고 미리 밝힙니다.</span></li><li><b>언제든 취소·삭제</b><span>예약 취소와 정보 삭제를 메일로 언제든 요청할 수 있습니다.</span></li><li><b>출간 알림을 먼저</b><span>예약자에게 결제가 열리는 시점을 가장 먼저 알려 드립니다.</span></li><li><b>1997년 창간 매체의 책</b><span>데일리머니를 만든 국회일보사가 펴냅니다.</span></li><li><b>40년 경력 기자의 저서</b><span>조찬우 저자의 현장 경험이 담긴 책입니다.</span></li><li><b>전자책·소장판 선택</b><span>책 받는 형태를 직접 고를 수 있습니다.</span></li><li><b>지식 구독까지</b><span>책뿐 아니라 지식 구독·교육 상품도 예약합니다.</span></li><li><b>중소기업·CEO 서비스</b><span>회사에 필요한 AI 서비스도 함께 예약합니다.</span></li><li><b>투자 권유가 아님을 밝힌다</b><span>투자 관련 책·구독은 정보·교육 목적이라고 분명히 적었습니다.</span></li><li><b>GIP 패밀리로 바로 이동</b><span>관심 있는 서비스 홈페이지로 배너 한 번에 넘어갑니다.</span></li><li><b>필수 항목만 받는다</b><span>휴대폰 번호와 남기실 말씀은 선택이라 꼭 필요한 정보만 받습니다.</span></li><li><b>예약 내용 복사</b><span>메일 프로그램이 없어도 예약 내용을 복사해 보낼 수 있습니다.</span></li></ol></div><p class="gax-note">유니콘(기업가치 1조 원 이상 비상장 기업)은 GIP AX가 지향하는 목표이며, 현재 기업가치나 실적을 뜻하지 않습니다. 아래 근거는 이 홈페이지에 공개된 서비스 구성과 운영 원칙을 정리한 것으로, 매출이나 성과를 약속하지 않습니다.</p></div></section>
-<footer><div class="wrap"><div class="ft-brand"><img src="reserve-ci-192.png" width="44" height="44" alt="GIP 통합 사전 예약 센터 심볼 마크"><div>
+<!--upg-lite-body--><div class="upg-lite-share"><p>이 페이지가 도움이 되면 필요한 분께 전해 주세요.</p><div class="upg-share" aria-label="이 페이지 공유"><button class="upg-btn ghost" type="button" data-upg-share="https://chochanwoo7114-dot.github.io/gip-reserve/" data-kind="native">공유하기</button><button class="upg-btn ghost" type="button" data-upg-share="https://chochanwoo7114-dot.github.io/gip-reserve/">주소 복사</button></div></div><button id="upg-top" type="button" aria-label="맨 위로">↑</button><nav id="upg-bar" aria-label="빠른 메뉴"><a class="upg-btn" href="#main">예약하러 가기</a><a class="upg-btn ghost" href="tel:027833114">전화 문의</a></nav><!--/upg-lite-body--><footer><div class="wrap"><div class="ft-brand"><img src="reserve-ci-192.png" width="44" height="44" alt="GIP 통합 사전 예약 센터 심볼 마크"><div>
 상호 국회일보사(Assembly Daily News) · 대표 조찬우 · 서울특별시 강남구 강남대로92길 31, 6층 107호(역삼동) · 사업자등록번호 868-15-02223 · 출판사 신고 제2026-000457호 · 통신판매업 신고 준비 중(결제 개통 전 신고 예정) · 문의 02-783-3114 · chochanwoo7114@gmail.com
 </div></div></div></footer>
 <script>
@@ -354,5 +408,22 @@ function init(){
 var tries=0;function go(){if(document.querySelectorAll('main h2, section h2').length<2&&tries++<30){setTimeout(go,400);return}init()}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
-</script></body>
+</script><!--upg-lite-js--><script>
+(function(){
+ var bar=document.getElementById('upg-progress'),top=document.getElementById('upg-top');
+ function onS(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight,y=h.scrollTop||document.body.scrollTop;if(bar)bar.style.width=(m>0?y/m*100:0)+'%';if(top)top.classList.toggle('on',y>600)}
+ window.addEventListener('scroll',onS,{passive:true});onS();
+ if(top)top.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+ window.upgToast=function(t){var d=document.createElement('div');d.className='upg-toast';d.setAttribute('role','status');d.textContent=t;document.body.appendChild(d);setTimeout(function(){d.remove()},2200)};
+ window.upgCopy=function(t,msg){function ok(){upgToast(msg||'복사했습니다')}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){fb()})}else fb();
+  function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){upgToast('복사하지 못했습니다. 직접 선택해 복사해 주세요')}a.remove()}};
+ window.upgStore={get:function(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+ document.querySelectorAll('[data-upg-share]').forEach(function(b){b.addEventListener('click',function(){
+  var u=b.getAttribute('data-upg-share'),t=document.title;
+  if(b.dataset.kind==='native'&&navigator.share){navigator.share({title:t,url:u}).catch(function(){})}else upgCopy(u,'주소를 복사했습니다');
+ })});
+ document.querySelectorAll('a[target=_blank]').forEach(function(a){var r=(a.getAttribute('rel')||'');if(r.indexOf('noopener')<0)a.setAttribute('rel',(r+' noopener').trim())});
+})();
+</script><!--/upg-lite-js--></body>
 </html>
