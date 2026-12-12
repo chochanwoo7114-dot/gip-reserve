@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chochanwoo7114-dot.github.io/gip-reserve/sitemap.xml
