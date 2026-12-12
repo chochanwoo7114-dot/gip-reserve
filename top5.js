@@ -75,7 +75,10 @@
     window.__t5hash = fromHash;
     window.__t5click = ( function(e){ var a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return; var h = a.getAttribute('href').slice(1); C.items.forEach(function(it, i){ if (it.id === h) { e.preventDefault(); history.replaceState(null, '', '#' + h); go(i, true); wrap.scrollIntoView({ behavior: 'smooth', block: 'start' }); } }); });
     if (C.clone && first) setInterval(function(){ if (!document.getElementById('gip-top5')) { tries = 0; ready(); } }, 1000);
-    go(0); fromHash();
+    /* t5-fixh 2026-12-13: 탭마다 높이가 달라 아래 본문이 튀던 흔들림 제거 — 모든 탭을 가장 큰 탭 높이로 고정 */
+    function fixH(){ var mx=0; panels.forEach(function(p){ p.style.minHeight=''; var h=p.hidden; p.hidden=false; var v=p.offsetHeight; p.hidden=h; if(v>mx) mx=v; }); if(mx) panels.forEach(function(p){ p.style.minHeight=mx+'px'; }); }
+    var fxT; function fixSoon(){ clearTimeout(fxT); fxT=setTimeout(fixH,150); }
+    go(0); fromHash(); fixH(); setTimeout(fixH,1500); setTimeout(fixH,4000); addEventListener('resize',fixSoon); addEventListener('load',fixH);
   }
   if (document.readyState === 'loading' && !document.querySelector(C.after || C.before)) document.addEventListener('DOMContentLoaded', ready); else ready();
 })();
