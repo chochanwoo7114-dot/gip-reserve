@@ -270,7 +270,7 @@ if(navigator.share){try{await navigator.share({title:name,text:txt.value.replace
 msg.textContent=await copy(txt.value)?'공유 문구를 복사했습니다. 카카오톡 대화방에 붙여 넣으세요.':'복사가 막혀 있습니다. 공유 문구 칸을 길게 눌러 복사해 주세요.'});
 draw();})();</script><!--/gip-curator--><footer><div class="wrap"><div class="ft-brand"><img src="reserve-ci-192.png" width="44" height="44" alt="GIP 통합 사전 예약 센터 심볼 마크"><div>
 상호 국회일보사(Assembly Daily News) · 대표 조찬우 · 서울특별시 강남구 강남대로92길 31, 6층 107호(역삼동) · 사업자등록번호 868-15-02223 · 출판사 신고 제2026-000457호 · 통신판매업 신고 준비 중(결제 개통 전 신고 예정) · 문의 02-783-3114 · chochanwoo7114@gmail.com
-</div></div></div></footer>
+</div></div></div><!--gip-fix-1213-privacy--><p style="font-size:12px;margin:6px 0 0"><a href="https://www.gipax.kr/#privacy" rel="noopener">개인정보처리방침</a></p></footer>
 <script>
 const BOOKS=[["AI 활용해야 살아남는다","12월 2일"],["AGI가 재테크를 대신한다","12월 3일"],["AGI 버블","12월 4일"],["재테크 스킬이 부를 좌우한다","12월 7일"],["은행이 사라진다","12월 8일"],["AGI 다루는 스킬이 돈이다","12월 9일"],["금융 교육이 성패를 가른다","12월 10일"],["돈의 시크릿 1권","12월 10일 전자책"],["에이전틱 뱅크런","12월 11일"],["부의 대이동","12월 14일"],["AGI 수혜주 100","12월 15일"],["월급이 끊기는 시대","12월 16일"],["증권사의 마지막 10년","12월 17일"],["보험의 재발명","12월 18일"],["AI 신용평가 혁명","12월 21일"],["금융 일자리 대이동","12월 22일"],["빅테크 vs 은행","12월 23일"],["중앙은행과 AGI","12월 24일"],["금융 보안 대전쟁","12월 28일"],["금융 규제의 새 판","12월 29일"],["AI CFO의 시대","12월 30일"],["워런 버핏 — 가치 투자의 현인","출간 준비 중"],["나는 운이 좋다 (3권)","연말·신년"],["부자의 문장 100일 필사","2027년 1월"],["세계 거장들의 주식 비법 (시리즈)","순차 출간"]];
 const SUBS=[["데일리머니 인사이트 허브 구독","상한가·딥다이브·조찬우 칼럼"],["경제투데이 분석 구독","10종 분석 콘텐츠"],["INTELCORE 경제 인텔리전스","아침 브리핑·리포트"],["Q-Lens 정량 분석 툴","이용권"],["MegaSector 30 산업 리서치","교육 과정"],["KidsMoney 용돈학교","어린이 금융 교육"]];
@@ -364,7 +364,7 @@ var tries=0;function init(){
  D=as.map(function(a){var st=a.getAttribute('style'),img=a.querySelector('.mk img'),mb=a.querySelector('.mk b');
   var bm=(st||'').match(/background\s*:\s*([^;]+)/);return {bg:bm?bm[1].trim():'',u:a.href,h:a.getAttribute('data-domain-href')||a.href,en:tx(a,'.en'),ko:tx(a,'.ko'),ds:tx(a,'.ds'),c1:col(st,'--b1','#334155'),c2:col(st,'--b2','#FDE68A'),im:img?img.getAttribute('src'):'',mo:mb?mb.textContent:'',now:a.hasAttribute('aria-current'),tg:a.getAttribute('target')}});
  var el=document.createElement('aside');el.className='gbr';el.id='gbr';el.setAttribute('aria-label','GIP 패밀리 22곳 바로가기');
- var h='<div class="gbr-hd"><button type="button" class="gbr-tg" aria-controls="gbr-ls"></button><button type="button" class="gbr-all" title="20개 배너를 한 장으로 다른 이름으로 저장">전체 저장</button></div><ul class="gbr-ls" id="gbr-ls">';
+ var h='<div class="gbr-hd"><button type="button" class="gbr-tg" aria-controls="gbr-ls" aria-label="패밀리 목록 펼치기"></button><button type="button" class="gbr-all" title="20개 배너를 한 장으로 다른 이름으로 저장">전체 저장</button></div><ul class="gbr-ls" id="gbr-ls">';
  D.forEach(function(d,i){var e=function(s){return s.replace(/[&<>"]/g,function(z){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[z]})};
   h+='<li style="--c:'+d.c1+(d.bg?';--bg:'+e(d.bg):'')+'"><a class="gbr-a" href="'+e(d.u)+'"'+(d.tg?' target="'+e(d.tg)+'" rel="noopener"':'')+(d.now?' aria-current="page"':'')+' title="'+e(d.ko+' · '+d.en+' — '+d.ds)+'"><span class="gbr-mk">'+(d.im?'<img src="'+e(d.im)+'" alt="" width="30" height="30">':'<b>'+e(d.mo||d.en.slice(0,2))+'</b>')+'</span><span class="gbr-tx"><b>'+e(d.ko)+'</b><small>'+e(d.en)+'</small></span></a><button type="button" class="gbr-sv" data-i="'+i+'" title="'+e(d.ko)+' 배너 다른 이름으로 저장" aria-label="'+e(d.ko)+' 배너 다른 이름으로 저장">저장</button></li>'});
  el.innerHTML=h+'</ul>';document.body.appendChild(el);
