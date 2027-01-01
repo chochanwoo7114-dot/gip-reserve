@@ -1,0 +1,1 @@
+{"name": "GIP 통합 사전 예약 센터", "short_name": "사전 예약", "lang": "ko", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0F2A4A", "icons": [{"src": "reserve-ci-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "reserve-ci-512.png", "sizes": "512x512", "type": "image/png"}]}
